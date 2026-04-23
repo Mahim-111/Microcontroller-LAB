@@ -150,10 +150,8 @@ for (int i = 27; i <= 31; i++) {
 
 ```
 Core/
-Drivers/
-STM32xxxx.ioc
-main.c
-README.md
+ Src/
+  main.c
 ```
 
 ---
